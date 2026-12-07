@@ -16,46 +16,46 @@
   <text x="50.0" y="147.0" text-anchor="end" font-size="12" fill="#6b7280">300</text>
   <line x1="58.0" y1="68.0" x2="780.0" y2="68.0" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 3"/>
   <text x="50.0" y="72.0" text-anchor="end" font-size="12" fill="#6b7280">400</text>
-  <rect x="75.6" y="262.6" width="32.0" height="105.4" rx="3" fill="#dc4c3e"/>
-  <text x="91.6" y="257.6" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">141%</text>
-  <rect x="111.6" y="235.7" width="32.0" height="132.3" rx="3" fill="#0f8b6d"/>
-  <text x="127.6" y="230.7" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">176%</text>
+  <rect x="75.6" y="261.3" width="32.0" height="106.7" rx="3" fill="#dc4c3e"/>
+  <text x="91.6" y="256.3" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">142%</text>
+  <rect x="111.6" y="231.0" width="32.0" height="137.0" rx="3" fill="#0f8b6d"/>
+  <text x="127.6" y="226.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">183%</text>
   <text x="109.6" y="386.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">B0</text>
   <text x="109.6" y="402.0" text-anchor="middle" font-size="11" fill="#6b7280">0% / 0ms</text>
-  <rect x="178.7" y="254.9" width="32.0" height="113.1" rx="3" fill="#dc4c3e"/>
-  <text x="194.7" y="249.9" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">151%</text>
-  <rect x="214.7" y="222.9" width="32.0" height="145.1" rx="3" fill="#0f8b6d"/>
-  <text x="230.7" y="217.9" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">194%</text>
+  <rect x="178.7" y="255.5" width="32.0" height="112.5" rx="3" fill="#dc4c3e"/>
+  <text x="194.7" y="250.5" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">150%</text>
+  <rect x="214.7" y="222.8" width="32.0" height="145.2" rx="3" fill="#0f8b6d"/>
+  <text x="230.7" y="217.8" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">194%</text>
   <text x="212.7" y="386.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">B1</text>
   <text x="212.7" y="402.0" text-anchor="middle" font-size="11" fill="#6b7280">Loss 5%</text>
-  <rect x="281.9" y="239.9" width="32.0" height="128.1" rx="3" fill="#dc4c3e"/>
-  <text x="297.9" y="234.9" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">171%</text>
-  <rect x="317.9" y="213.9" width="32.0" height="154.1" rx="3" fill="#0f8b6d"/>
-  <text x="333.9" y="208.9" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">205%</text>
+  <rect x="281.9" y="224.2" width="32.0" height="143.8" rx="3" fill="#dc4c3e"/>
+  <text x="297.9" y="219.2" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">192%</text>
+  <rect x="317.9" y="210.3" width="32.0" height="157.7" rx="3" fill="#0f8b6d"/>
+  <text x="333.9" y="205.3" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">210%</text>
   <text x="315.9" y="386.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">B2</text>
   <text x="315.9" y="402.0" text-anchor="middle" font-size="11" fill="#6b7280">Loss 10%</text>
-  <rect x="385.0" y="139.6" width="32.0" height="228.4" rx="3" fill="#dc4c3e"/>
-  <text x="401.0" y="134.6" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">304%</text>
-  <rect x="421.0" y="190.0" width="32.0" height="178.0" rx="3" fill="#0f8b6d"/>
-  <text x="437.0" y="185.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">237%</text>
+  <rect x="385.0" y="135.2" width="32.0" height="232.8" rx="3" fill="#dc4c3e"/>
+  <text x="401.0" y="130.2" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">310%</text>
+  <rect x="421.0" y="177.5" width="32.0" height="190.5" rx="3" fill="#0f8b6d"/>
+  <text x="437.0" y="172.5" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">254%</text>
   <text x="419.0" y="386.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">B3</text>
   <text x="419.0" y="402.0" text-anchor="middle" font-size="11" fill="#6b7280">Loss 20%</text>
-  <rect x="488.1" y="266.3" width="32.0" height="101.7" rx="3" fill="#dc4c3e"/>
-  <text x="504.1" y="261.3" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">136%</text>
-  <rect x="524.1" y="239.3" width="32.0" height="128.7" rx="3" fill="#0f8b6d"/>
-  <text x="540.1" y="234.3" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">172%</text>
+  <rect x="488.1" y="266.2" width="32.0" height="101.8" rx="3" fill="#dc4c3e"/>
+  <text x="504.1" y="261.2" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">136%</text>
+  <rect x="524.1" y="238.0" width="32.0" height="130.0" rx="3" fill="#0f8b6d"/>
+  <text x="540.1" y="233.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">173%</text>
   <text x="522.1" y="386.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">B4</text>
   <text x="522.1" y="402.0" text-anchor="middle" font-size="11" fill="#6b7280">Delay 100ms</text>
-  <rect x="591.3" y="264.1" width="32.0" height="103.9" rx="3" fill="#dc4c3e"/>
-  <text x="607.3" y="259.1" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">138%</text>
-  <rect x="627.3" y="237.2" width="32.0" height="130.8" rx="3" fill="#0f8b6d"/>
-  <text x="643.3" y="232.2" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">174%</text>
+  <rect x="591.3" y="257.3" width="32.0" height="110.7" rx="3" fill="#dc4c3e"/>
+  <text x="607.3" y="252.3" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">148%</text>
+  <rect x="627.3" y="210.9" width="32.0" height="157.1" rx="3" fill="#0f8b6d"/>
+  <text x="643.3" y="205.9" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">210%</text>
   <text x="625.3" y="386.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">B5</text>
   <text x="625.3" y="402.0" text-anchor="middle" font-size="11" fill="#6b7280">Delay 300ms</text>
-  <rect x="694.4" y="216.9" width="32.0" height="151.1" rx="3" fill="#dc4c3e"/>
-  <text x="710.4" y="211.9" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">201%</text>
-  <rect x="730.4" y="219.6" width="32.0" height="148.4" rx="3" fill="#0f8b6d"/>
-  <text x="746.4" y="214.6" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">198%</text>
+  <rect x="694.4" y="195.6" width="32.0" height="172.4" rx="3" fill="#dc4c3e"/>
+  <text x="710.4" y="190.6" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">230%</text>
+  <rect x="730.4" y="209.7" width="32.0" height="158.3" rx="3" fill="#0f8b6d"/>
+  <text x="746.4" y="204.7" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">211%</text>
   <text x="728.4" y="386.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">B6</text>
   <text x="728.4" y="402.0" text-anchor="middle" font-size="11" fill="#6b7280">D200+L10%</text>
 </svg>
