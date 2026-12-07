@@ -46,16 +46,16 @@
   <text x="540.1" y="233.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">173%</text>
   <text x="522.1" y="386.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">B4</text>
   <text x="522.1" y="402.0" text-anchor="middle" font-size="11" fill="#6b7280">Delay 100ms</text>
-  <rect x="591.3" y="257.3" width="32.0" height="110.7" rx="3" fill="#dc4c3e"/>
-  <text x="607.3" y="252.3" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">148%</text>
-  <rect x="627.3" y="210.9" width="32.0" height="157.1" rx="3" fill="#0f8b6d"/>
-  <text x="643.3" y="205.9" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">210%</text>
+  <rect x="591.3" y="260.7" width="32.0" height="107.3" rx="3" fill="#dc4c3e"/>
+  <text x="607.3" y="255.7" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">143%</text>
+  <rect x="627.3" y="226.9" width="32.0" height="141.1" rx="3" fill="#0f8b6d"/>
+  <text x="643.3" y="221.9" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">188%</text>
   <text x="625.3" y="386.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">B5</text>
   <text x="625.3" y="402.0" text-anchor="middle" font-size="11" fill="#6b7280">Delay 300ms</text>
-  <rect x="694.4" y="195.6" width="32.0" height="172.4" rx="3" fill="#dc4c3e"/>
-  <text x="710.4" y="190.6" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">230%</text>
-  <rect x="730.4" y="209.7" width="32.0" height="158.3" rx="3" fill="#0f8b6d"/>
-  <text x="746.4" y="204.7" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">211%</text>
+  <rect x="694.4" y="208.2" width="32.0" height="159.8" rx="3" fill="#dc4c3e"/>
+  <text x="710.4" y="203.2" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">213%</text>
+  <rect x="730.4" y="224.6" width="32.0" height="143.4" rx="3" fill="#0f8b6d"/>
+  <text x="746.4" y="219.6" text-anchor="middle" font-size="11" font-weight="600" fill="#1f2937">191%</text>
   <text x="728.4" y="386.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">B6</text>
   <text x="728.4" y="402.0" text-anchor="middle" font-size="11" fill="#6b7280">D200+L10%</text>
 </svg>
