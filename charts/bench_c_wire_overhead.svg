@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 420" width="1180" height="420" style="font-family: Inter, system-ui, -apple-system, sans-serif; background: #ffffff;">
+  <rect width="1180" height="420" fill="#ffffff" />
+  <text x="28" y="36" font-size="20" font-weight="700" fill="#111827">Scenario C: Wire Overhead (% of Total L2 Bytes)</text>
+  <text x="28" y="56" font-size="12.5" fill="#64748b">ESP32 Publisher → EMQX Broker (br-wan) · Left: Delay (C0-C5) · Right: Packet Loss (C0, C6-C9)</text>
+  <line x1="970.0" y1="30" x2="994.0" y2="30" stroke="#2573b3" stroke-width="2.4" />
+  <circle cx="982.0" cy="30" r="4.4" fill="#2573b3" stroke="#ffffff" stroke-width="1.2" />
+  <text x="1000.0" y="34" font-size="13" font-weight="600" fill="#111827">QUIC</text>
+  <line x1="1052.0" y1="30" x2="1076.0" y2="30" stroke="#c14343" stroke-width="2.4" />
+  <rect x="1060.0" y="26" width="8.0" height="8.0" fill="#c14343" stroke="#ffffff" stroke-width="1.2" />
+  <text x="1082.0" y="34" font-size="13" font-weight="600" fill="#111827">TCP/TLS 1.3</text>
+  <line x1="24" y1="68" x2="1156" y2="68" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="24" y="80" width="556" height="326" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="600" y="80" width="556" height="326" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="86.0" y="120.0" width="470.0" height="240.0" fill="#fafafa" />
+  <text x="86.0" y="109.0" font-size="14" font-weight="600" fill="#111827">Wire Overhead (Delay)</text>
+  <line x1="86.0" y1="360.0" x2="556.0" y2="360.0" stroke="#e2e8f0" stroke-width="1" />
+  <text x="78.0" y="364.0" text-anchor="end" font-size="11" fill="#64748b">0</text>
+  <line x1="86.0" y1="302.9" x2="556.0" y2="302.9" stroke="#e2e8f0" stroke-width="1" />
+  <text x="78.0" y="306.9" text-anchor="end" font-size="11" fill="#64748b">25</text>
+  <line x1="86.0" y1="245.7" x2="556.0" y2="245.7" stroke="#e2e8f0" stroke-width="1" />
+  <text x="78.0" y="249.7" text-anchor="end" font-size="11" fill="#64748b">50</text>
+  <line x1="86.0" y1="188.6" x2="556.0" y2="188.6" stroke="#e2e8f0" stroke-width="1" />
+  <text x="78.0" y="192.6" text-anchor="end" font-size="11" fill="#64748b">75</text>
+  <line x1="86.0" y1="131.4" x2="556.0" y2="131.4" stroke="#e2e8f0" stroke-width="1" />
+  <text x="78.0" y="135.4" text-anchor="end" font-size="11" fill="#64748b">100</text>
+  <text x="43.0" y="240.0" text-anchor="middle" font-size="11" fill="#64748b" transform="rotate(-90 43.0 240.0)">%</text>
+  <polyline points="86.0,320.8 180.0,326.2 274.0,324.7 368.0,326.6 462.0,326.4 556.0,326.3" fill="none" stroke="#c14343" stroke-width="2.4" stroke-linejoin="round" />
+  <polyline points="86.0,298.2 180.0,300.9 274.0,300.8 368.0,300.4 462.0,298.5 556.0,285.8" fill="none" stroke="#2573b3" stroke-width="2.4" stroke-linejoin="round" />
+  <rect class="pt pt-mean" data-tip="C0 (0 ms) · TCP/TLS 1.3: 17.1%" x="81.8" y="316.6" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C0 (0 ms) · TCP/TLS 1.3: 17.1%</title></rect>
+  <rect class="pt pt-mean" data-tip="C1 (100 ms) · TCP/TLS 1.3: 14.8%" x="175.8" y="322.0" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C1 (100 ms) · TCP/TLS 1.3: 14.8%</title></rect>
+  <rect class="pt pt-mean" data-tip="C2 (200 ms) · TCP/TLS 1.3: 15.4%" x="269.8" y="320.5" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C2 (200 ms) · TCP/TLS 1.3: 15.4%</title></rect>
+  <rect class="pt pt-mean" data-tip="C3 (300 ms) · TCP/TLS 1.3: 14.6%" x="363.8" y="322.4" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C3 (300 ms) · TCP/TLS 1.3: 14.6%</title></rect>
+  <rect class="pt pt-mean" data-tip="C4 (400 ms) · TCP/TLS 1.3: 14.7%" x="457.8" y="322.2" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C4 (400 ms) · TCP/TLS 1.3: 14.7%</title></rect>
+  <rect class="pt pt-mean" data-tip="C5 (500 ms) · TCP/TLS 1.3: 14.8%" x="551.8" y="322.1" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C5 (500 ms) · TCP/TLS 1.3: 14.8%</title></rect>
+  <circle class="pt pt-mean" data-tip="C0 (0 ms) · QUIC: 27.0%" cx="86.0" cy="298.2" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C0 (0 ms) · QUIC: 27.0%</title></circle>
+  <circle class="pt pt-mean" data-tip="C1 (100 ms) · QUIC: 25.9%" cx="180.0" cy="300.9" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C1 (100 ms) · QUIC: 25.9%</title></circle>
+  <circle class="pt pt-mean" data-tip="C2 (200 ms) · QUIC: 25.9%" cx="274.0" cy="300.8" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C2 (200 ms) · QUIC: 25.9%</title></circle>
+  <circle class="pt pt-mean" data-tip="C3 (300 ms) · QUIC: 26.1%" cx="368.0" cy="300.4" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C3 (300 ms) · QUIC: 26.1%</title></circle>
+  <circle class="pt pt-mean" data-tip="C4 (400 ms) · QUIC: 26.9%" cx="462.0" cy="298.5" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C4 (400 ms) · QUIC: 26.9%</title></circle>
+  <circle class="pt pt-mean" data-tip="C5 (500 ms) · QUIC: 32.5%" cx="556.0" cy="285.8" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C5 (500 ms) · QUIC: 32.5%</title></circle>
+  <text x="86.0" y="377.0" text-anchor="middle" font-size="11" fill="#64748b">0</text>
+  <text x="180.0" y="377.0" text-anchor="middle" font-size="11" fill="#64748b">100</text>
+  <text x="274.0" y="377.0" text-anchor="middle" font-size="11" fill="#64748b">200</text>
+  <text x="368.0" y="377.0" text-anchor="middle" font-size="11" fill="#64748b">300</text>
+  <text x="462.0" y="377.0" text-anchor="middle" font-size="11" fill="#64748b">400</text>
+  <text x="556.0" y="377.0" text-anchor="middle" font-size="11" fill="#64748b">500</text>
+  <text x="321.0" y="395.0" text-anchor="middle" font-size="12" font-weight="500" fill="#111827">Added delay (netem, ms)</text>
+  <rect x="662.0" y="120.0" width="470.0" height="240.0" fill="#fafafa" />
+  <text x="662.0" y="109.0" font-size="14" font-weight="600" fill="#111827">Wire Overhead (Packet Loss)</text>
+  <line x1="662.0" y1="360.0" x2="1132.0" y2="360.0" stroke="#e2e8f0" stroke-width="1" />
+  <text x="654.0" y="364.0" text-anchor="end" font-size="11" fill="#64748b">0</text>
+  <line x1="662.0" y1="302.9" x2="1132.0" y2="302.9" stroke="#e2e8f0" stroke-width="1" />
+  <text x="654.0" y="306.9" text-anchor="end" font-size="11" fill="#64748b">25</text>
+  <line x1="662.0" y1="245.7" x2="1132.0" y2="245.7" stroke="#e2e8f0" stroke-width="1" />
+  <text x="654.0" y="249.7" text-anchor="end" font-size="11" fill="#64748b">50</text>
+  <line x1="662.0" y1="188.6" x2="1132.0" y2="188.6" stroke="#e2e8f0" stroke-width="1" />
+  <text x="654.0" y="192.6" text-anchor="end" font-size="11" fill="#64748b">75</text>
+  <line x1="662.0" y1="131.4" x2="1132.0" y2="131.4" stroke="#e2e8f0" stroke-width="1" />
+  <text x="654.0" y="135.4" text-anchor="end" font-size="11" fill="#64748b">100</text>
+  <text x="619.0" y="240.0" text-anchor="middle" font-size="11" fill="#64748b" transform="rotate(-90 619.0 240.0)">%</text>
+  <polyline points="662.0,320.8 779.5,323.3 897.0,319.7 1014.5,310.3 1132.0,297.6" fill="none" stroke="#c14343" stroke-width="2.4" stroke-linejoin="round" />
+  <polyline points="662.0,298.2 779.5,293.0 897.0,291.3 1014.5,287.5 1132.0,283.4" fill="none" stroke="#2573b3" stroke-width="2.4" stroke-linejoin="round" />
+  <rect class="pt pt-mean" data-tip="C0 (0%) · TCP/TLS 1.3: 17.1%" x="657.8" y="316.6" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C0 (0%) · TCP/TLS 1.3: 17.1%</title></rect>
+  <rect class="pt pt-mean" data-tip="C6 (5%) · TCP/TLS 1.3: 16.1%" x="775.3" y="319.1" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C6 (5%) · TCP/TLS 1.3: 16.1%</title></rect>
+  <rect class="pt pt-mean" data-tip="C7 (10%) · TCP/TLS 1.3: 17.6%" x="892.8" y="315.5" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C7 (10%) · TCP/TLS 1.3: 17.6%</title></rect>
+  <rect class="pt pt-mean" data-tip="C8 (15%) · TCP/TLS 1.3: 21.7%" x="1010.3" y="306.1" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C8 (15%) · TCP/TLS 1.3: 21.7%</title></rect>
+  <rect class="pt pt-mean" data-tip="C9 (20%) · TCP/TLS 1.3: 27.3%" x="1127.8" y="293.4" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C9 (20%) · TCP/TLS 1.3: 27.3%</title></rect>
+  <circle class="pt pt-mean" data-tip="C0 (0%) · QUIC: 27.0%" cx="662.0" cy="298.2" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C0 (0%) · QUIC: 27.0%</title></circle>
+  <circle class="pt pt-mean" data-tip="C6 (5%) · QUIC: 29.3%" cx="779.5" cy="293.0" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C6 (5%) · QUIC: 29.3%</title></circle>
+  <circle class="pt pt-mean" data-tip="C7 (10%) · QUIC: 30.0%" cx="897.0" cy="291.3" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C7 (10%) · QUIC: 30.0%</title></circle>
+  <circle class="pt pt-mean" data-tip="C8 (15%) · QUIC: 31.7%" cx="1014.5" cy="287.5" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C8 (15%) · QUIC: 31.7%</title></circle>
+  <circle class="pt pt-mean" data-tip="C9 (20%) · QUIC: 33.5%" cx="1132.0" cy="283.4" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C9 (20%) · QUIC: 33.5%</title></circle>
+  <text x="662.0" y="377.0" text-anchor="middle" font-size="11" fill="#64748b">0</text>
+  <text x="779.5" y="377.0" text-anchor="middle" font-size="11" fill="#64748b">5</text>
+  <text x="897.0" y="377.0" text-anchor="middle" font-size="11" fill="#64748b">10</text>
+  <text x="1014.5" y="377.0" text-anchor="middle" font-size="11" fill="#64748b">15</text>
+  <text x="1132.0" y="377.0" text-anchor="middle" font-size="11" fill="#64748b">20</text>
+  <text x="897.0" y="395.0" text-anchor="middle" font-size="12" font-weight="500" fill="#111827">Packet loss (netem, %)</text>
+</svg>

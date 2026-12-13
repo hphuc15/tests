@@ -1,0 +1,432 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" width="1440" height="860" style="font-family: Inter, system-ui, -apple-system, sans-serif; background: #ffffff;">
+  <rect width="1440" height="860" fill="#ffffff" />
+  <text x="28" y="36" font-size="20" font-weight="700" fill="#111827">Scenario C Overview (Packet Loss): MQTT over QUIC vs MQTT over TCP/TLS 1.3</text>
+  <text x="28" y="56" font-size="12.5" fill="#64748b">ESP32 Publisher → EMQX Broker · 10 iterations × 100 msgs (1 KB QoS 0) per profile</text>
+  <line x1="1230.0" y1="30" x2="1254.0" y2="30" stroke="#2573b3" stroke-width="2.4" />
+  <circle cx="1242.0" cy="30" r="4.4" fill="#2573b3" stroke="#ffffff" stroke-width="1.2" />
+  <text x="1260.0" y="34" font-size="13" font-weight="600" fill="#111827">QUIC</text>
+  <line x1="1312.0" y1="30" x2="1336.0" y2="30" stroke="#c14343" stroke-width="2.4" />
+  <rect x="1320.0" y="26" width="8.0" height="8.0" fill="#c14343" stroke="#ffffff" stroke-width="1.2" />
+  <text x="1342.0" y="34" font-size="13" font-weight="600" fill="#111827">TCP/TLS 1.3</text>
+  <line x1="24" y1="68" x2="1416" y2="68" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="24" y="84" width="684" height="368" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="88.0" y="126.0" width="594.0" height="278.0" fill="#fafafa" />
+  <text x="88.0" y="115.0" font-size="14" font-weight="600" fill="#111827">Scenario C: Wire Throughput</text>
+  <line x1="88.0" y1="404.0" x2="682.0" y2="404.0" stroke="#e2e8f0" stroke-width="1" />
+  <text x="80.0" y="408.0" text-anchor="end" font-size="11" fill="#64748b">0</text>
+  <line x1="88.0" y1="311.3" x2="682.0" y2="311.3" stroke="#e2e8f0" stroke-width="1" />
+  <text x="80.0" y="315.3" text-anchor="end" font-size="11" fill="#64748b">50</text>
+  <line x1="88.0" y1="218.7" x2="682.0" y2="218.7" stroke="#e2e8f0" stroke-width="1" />
+  <text x="80.0" y="222.7" text-anchor="end" font-size="11" fill="#64748b">100</text>
+  <line x1="88.0" y1="126.0" x2="682.0" y2="126.0" stroke="#e2e8f0" stroke-width="1" />
+  <text x="80.0" y="130.0" text-anchor="end" font-size="11" fill="#64748b">150</text>
+  <text x="45.0" y="265.0" text-anchor="middle" font-size="11" fill="#64748b" transform="rotate(-90 45.0 265.0)">kbps</text>
+  <polyline points="88.0,219.2 236.5,254.5 385.0,317.3 533.5,350.6 682.0,364.4" fill="none" stroke="#c14343" stroke-width="2.4" stroke-linejoin="round" />
+  <polyline points="88.0,193.9 236.5,187.9 385.0,185.5 533.5,181.2 682.0,174.9" fill="none" stroke="#2573b3" stroke-width="2.4" stroke-linejoin="round" />
+  <rect class="pt pt-mean" data-tip="C0 (0%) · TCP/TLS 1.3: 99.7 kbps" x="83.8" y="215.0" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C0 (0%) · TCP/TLS 1.3: 99.7 kbps</title></rect>
+  <rect class="pt pt-mean" data-tip="C6 (5%) · TCP/TLS 1.3: 80.6 kbps" x="232.3" y="250.3" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C6 (5%) · TCP/TLS 1.3: 80.6 kbps</title></rect>
+  <rect class="pt pt-mean" data-tip="C7 (10%) · TCP/TLS 1.3: 46.8 kbps" x="380.8" y="313.1" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C7 (10%) · TCP/TLS 1.3: 46.8 kbps</title></rect>
+  <rect class="pt pt-mean" data-tip="C8 (15%) · TCP/TLS 1.3: 28.8 kbps" x="529.3" y="346.4" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C8 (15%) · TCP/TLS 1.3: 28.8 kbps</title></rect>
+  <rect class="pt pt-mean" data-tip="C9 (20%) · TCP/TLS 1.3: 21.4 kbps" x="677.8" y="360.2" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C9 (20%) · TCP/TLS 1.3: 21.4 kbps</title></rect>
+  <circle class="pt pt-mean" data-tip="C0 (0%) · QUIC: 113.4 kbps" cx="88.0" cy="193.9" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C0 (0%) · QUIC: 113.4 kbps</title></circle>
+  <circle class="pt pt-mean" data-tip="C6 (5%) · QUIC: 116.6 kbps" cx="236.5" cy="187.9" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C6 (5%) · QUIC: 116.6 kbps</title></circle>
+  <circle class="pt pt-mean" data-tip="C7 (10%) · QUIC: 117.9 kbps" cx="385.0" cy="185.5" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C7 (10%) · QUIC: 117.9 kbps</title></circle>
+  <circle class="pt pt-mean" data-tip="C8 (15%) · QUIC: 120.2 kbps" cx="533.5" cy="181.2" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C8 (15%) · QUIC: 120.2 kbps</title></circle>
+  <circle class="pt pt-mean" data-tip="C9 (20%) · QUIC: 123.6 kbps" cx="682.0" cy="174.9" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C9 (20%) · QUIC: 123.6 kbps</title></circle>
+  <text x="88.0" y="421.0" text-anchor="middle" font-size="11" fill="#64748b">0</text>
+  <text x="236.5" y="421.0" text-anchor="middle" font-size="11" fill="#64748b">5</text>
+  <text x="385.0" y="421.0" text-anchor="middle" font-size="11" fill="#64748b">10</text>
+  <text x="533.5" y="421.0" text-anchor="middle" font-size="11" fill="#64748b">15</text>
+  <text x="682.0" y="421.0" text-anchor="middle" font-size="11" fill="#64748b">20</text>
+  <text x="385.0" y="439.0" text-anchor="middle" font-size="12" font-weight="500" fill="#111827">Packet loss (netem, %)</text>
+  <rect x="732" y="84" width="684" height="368" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="796.0" y="126.0" width="594.0" height="278.0" fill="#fafafa" />
+  <text x="796.0" y="115.0" font-size="14" font-weight="600" fill="#111827">Scenario C: Mean One-way Latency</text>
+  <line x1="796.0" y1="404.0" x2="1390.0" y2="404.0" stroke="#e2e8f0" stroke-width="1" />
+  <text x="788.0" y="408.0" text-anchor="end" font-size="11" fill="#64748b">0</text>
+  <line x1="796.0" y1="311.3" x2="1390.0" y2="311.3" stroke="#e2e8f0" stroke-width="1" />
+  <text x="788.0" y="315.3" text-anchor="end" font-size="11" fill="#64748b">2000</text>
+  <line x1="796.0" y1="218.7" x2="1390.0" y2="218.7" stroke="#e2e8f0" stroke-width="1" />
+  <text x="788.0" y="222.7" text-anchor="end" font-size="11" fill="#64748b">4000</text>
+  <line x1="796.0" y1="126.0" x2="1390.0" y2="126.0" stroke="#e2e8f0" stroke-width="1" />
+  <text x="788.0" y="130.0" text-anchor="end" font-size="11" fill="#64748b">6000</text>
+  <text x="753.0" y="265.0" text-anchor="middle" font-size="11" fill="#64748b" transform="rotate(-90 753.0 265.0)">ms</text>
+  <rect class="pt" data-tip="C0 (0%) · iter #1 · TCP/TLS: 13.7 ms" x="793.4" y="400.8" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #1 · TCP/TLS: 13.7 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #2 · TCP/TLS: 15.3 ms" x="793.4" y="400.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #2 · TCP/TLS: 15.3 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #3 · TCP/TLS: 22.6 ms" x="793.4" y="400.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #3 · TCP/TLS: 22.6 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #4 · TCP/TLS: 14.8 ms" x="793.4" y="400.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #4 · TCP/TLS: 14.8 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #5 · TCP/TLS: 17.5 ms" x="793.4" y="400.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #5 · TCP/TLS: 17.5 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #6 · TCP/TLS: 21.2 ms" x="793.4" y="400.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #6 · TCP/TLS: 21.2 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #7 · TCP/TLS: 14.7 ms" x="793.4" y="400.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #7 · TCP/TLS: 14.7 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #8 · TCP/TLS: 18.5 ms" x="793.4" y="400.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #8 · TCP/TLS: 18.5 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #9 · TCP/TLS: 14.9 ms" x="793.4" y="400.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #9 · TCP/TLS: 14.9 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #10 · TCP/TLS: 23.7 ms" x="793.4" y="400.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #10 · TCP/TLS: 23.7 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #1 · TCP/TLS: 447.4 ms" x="941.9" y="380.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #1 · TCP/TLS: 447.4 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #2 · TCP/TLS: 228.4 ms" x="941.9" y="390.8" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #2 · TCP/TLS: 228.4 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #3 · TCP/TLS: 577.9 ms" x="941.9" y="374.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #3 · TCP/TLS: 577.9 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #4 · TCP/TLS: 258.5 ms" x="941.9" y="389.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #4 · TCP/TLS: 258.5 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #5 · TCP/TLS: 332.0 ms" x="941.9" y="386.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #5 · TCP/TLS: 332.0 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #6 · TCP/TLS: 200.8 ms" x="941.9" y="392.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #6 · TCP/TLS: 200.8 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #7 · TCP/TLS: 271.3 ms" x="941.9" y="388.8" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #7 · TCP/TLS: 271.3 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #8 · TCP/TLS: 327.1 ms" x="941.9" y="386.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #8 · TCP/TLS: 327.1 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #9 · TCP/TLS: 514.3 ms" x="941.9" y="377.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #9 · TCP/TLS: 514.3 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #10 · TCP/TLS: 512.6 ms" x="941.9" y="377.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #10 · TCP/TLS: 512.6 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #1 · TCP/TLS: 805.5 ms" x="1090.4" y="364.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #1 · TCP/TLS: 805.5 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #2 · TCP/TLS: 907.4 ms" x="1090.4" y="359.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #2 · TCP/TLS: 907.4 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #3 · TCP/TLS: 278.1 ms" x="1090.4" y="388.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #3 · TCP/TLS: 278.1 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #4 · TCP/TLS: 722.1 ms" x="1090.4" y="367.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #4 · TCP/TLS: 722.1 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #5 · TCP/TLS: 1176.5 ms" x="1090.4" y="346.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #5 · TCP/TLS: 1176.5 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #6 · TCP/TLS: 690.0 ms" x="1090.4" y="369.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #6 · TCP/TLS: 690.0 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #7 · TCP/TLS: 570.4 ms" x="1090.4" y="375.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #7 · TCP/TLS: 570.4 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #8 · TCP/TLS: 662.8 ms" x="1090.4" y="370.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #8 · TCP/TLS: 662.8 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #9 · TCP/TLS: 1331.9 ms" x="1090.4" y="339.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #9 · TCP/TLS: 1331.9 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #10 · TCP/TLS: 997.9 ms" x="1090.4" y="355.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #10 · TCP/TLS: 997.9 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #1 · TCP/TLS: 1335.8 ms" x="1238.9" y="339.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #1 · TCP/TLS: 1335.8 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #2 · TCP/TLS: 1500.7 ms" x="1238.9" y="331.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #2 · TCP/TLS: 1500.7 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #3 · TCP/TLS: 830.5 ms" x="1238.9" y="362.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #3 · TCP/TLS: 830.5 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #4 · TCP/TLS: 1471.5 ms" x="1238.9" y="333.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #4 · TCP/TLS: 1471.5 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #5 · TCP/TLS: 1176.4 ms" x="1238.9" y="346.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #5 · TCP/TLS: 1176.4 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #6 · TCP/TLS: 1509.2 ms" x="1238.9" y="331.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #6 · TCP/TLS: 1509.2 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #7 · TCP/TLS: 1625.4 ms" x="1238.9" y="326.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #7 · TCP/TLS: 1625.4 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #8 · TCP/TLS: 1918.3 ms" x="1238.9" y="312.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #8 · TCP/TLS: 1918.3 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #9 · TCP/TLS: 985.6 ms" x="1238.9" y="355.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #9 · TCP/TLS: 985.6 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #10 · TCP/TLS: 1932.4 ms" x="1238.9" y="311.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #10 · TCP/TLS: 1932.4 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #1 · TCP/TLS: 3921.5 ms" x="1387.4" y="219.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #1 · TCP/TLS: 3921.5 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #2 · TCP/TLS: 1595.1 ms" x="1387.4" y="327.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #2 · TCP/TLS: 1595.1 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #3 · TCP/TLS: 1743.3 ms" x="1387.4" y="320.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #3 · TCP/TLS: 1743.3 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #4 · TCP/TLS: 3366.6 ms" x="1387.4" y="245.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #4 · TCP/TLS: 3366.6 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #5 · TCP/TLS: 1328.7 ms" x="1387.4" y="339.8" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #5 · TCP/TLS: 1328.7 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #6 · TCP/TLS: 742.2 ms" x="1387.4" y="367.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #6 · TCP/TLS: 742.2 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #8 · TCP/TLS: 1946.0 ms" x="1387.4" y="311.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #8 · TCP/TLS: 1946.0 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #9 · TCP/TLS: 2752.2 ms" x="1387.4" y="273.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #9 · TCP/TLS: 2752.2 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #10 · TCP/TLS: 2061.9 ms" x="1387.4" y="305.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #10 · TCP/TLS: 2061.9 ms</title></rect>
+  <circle class="pt" data-tip="C0 (0%) · iter #1 · QUIC: 33.9 ms" cx="796.0" cy="402.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #1 · QUIC: 33.9 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #2 · QUIC: 22.2 ms" cx="796.0" cy="403.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #2 · QUIC: 22.2 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #3 · QUIC: 22.2 ms" cx="796.0" cy="403.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #3 · QUIC: 22.2 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #4 · QUIC: 34.0 ms" cx="796.0" cy="402.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #4 · QUIC: 34.0 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #5 · QUIC: 22.3 ms" cx="796.0" cy="403.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #5 · QUIC: 22.3 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #6 · QUIC: 34.5 ms" cx="796.0" cy="402.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #6 · QUIC: 34.5 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #7 · QUIC: 34.6 ms" cx="796.0" cy="402.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #7 · QUIC: 34.6 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #8 · QUIC: 33.4 ms" cx="796.0" cy="402.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #8 · QUIC: 33.4 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #9 · QUIC: 31.6 ms" cx="796.0" cy="402.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #9 · QUIC: 31.6 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #10 · QUIC: 25.0 ms" cx="796.0" cy="402.8" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #10 · QUIC: 25.0 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #1 · QUIC: 46.7 ms" cx="944.5" cy="401.8" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #1 · QUIC: 46.7 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #2 · QUIC: 39.7 ms" cx="944.5" cy="402.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #2 · QUIC: 39.7 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #3 · QUIC: 34.8 ms" cx="944.5" cy="402.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #3 · QUIC: 34.8 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #4 · QUIC: 49.0 ms" cx="944.5" cy="401.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #4 · QUIC: 49.0 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #5 · QUIC: 41.9 ms" cx="944.5" cy="402.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #5 · QUIC: 41.9 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #6 · QUIC: 29.6 ms" cx="944.5" cy="402.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #6 · QUIC: 29.6 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #7 · QUIC: 53.5 ms" cx="944.5" cy="401.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #7 · QUIC: 53.5 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #8 · QUIC: 57.9 ms" cx="944.5" cy="401.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #8 · QUIC: 57.9 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #9 · QUIC: 33.9 ms" cx="944.5" cy="402.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #9 · QUIC: 33.9 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #10 · QUIC: 49.1 ms" cx="944.5" cy="401.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #10 · QUIC: 49.1 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #1 · QUIC: 48.5 ms" cx="1093.0" cy="401.8" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #1 · QUIC: 48.5 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #2 · QUIC: 54.7 ms" cx="1093.0" cy="401.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #2 · QUIC: 54.7 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #3 · QUIC: 62.0 ms" cx="1093.0" cy="401.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #3 · QUIC: 62.0 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #4 · QUIC: 38.7 ms" cx="1093.0" cy="402.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #4 · QUIC: 38.7 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #5 · QUIC: 62.5 ms" cx="1093.0" cy="401.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #5 · QUIC: 62.5 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #6 · QUIC: 77.0 ms" cx="1093.0" cy="400.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #6 · QUIC: 77.0 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #7 · QUIC: 54.9 ms" cx="1093.0" cy="401.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #7 · QUIC: 54.9 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #8 · QUIC: 51.0 ms" cx="1093.0" cy="401.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #8 · QUIC: 51.0 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #9 · QUIC: 40.2 ms" cx="1093.0" cy="402.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #9 · QUIC: 40.2 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #10 · QUIC: 62.5 ms" cx="1093.0" cy="401.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #10 · QUIC: 62.5 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #1 · QUIC: 115.5 ms" cx="1241.5" cy="398.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #1 · QUIC: 115.5 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #2 · QUIC: 125.3 ms" cx="1241.5" cy="398.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #2 · QUIC: 125.3 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #3 · QUIC: 79.2 ms" cx="1241.5" cy="400.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #3 · QUIC: 79.2 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #4 · QUIC: 93.7 ms" cx="1241.5" cy="399.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #4 · QUIC: 93.7 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #5 · QUIC: 76.4 ms" cx="1241.5" cy="400.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #5 · QUIC: 76.4 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #6 · QUIC: 65.0 ms" cx="1241.5" cy="401.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #6 · QUIC: 65.0 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #7 · QUIC: 47.4 ms" cx="1241.5" cy="401.8" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #7 · QUIC: 47.4 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #8 · QUIC: 439.7 ms" cx="1241.5" cy="383.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #8 · QUIC: 439.7 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #9 · QUIC: 64.9 ms" cx="1241.5" cy="401.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #9 · QUIC: 64.9 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #10 · QUIC: 85.3 ms" cx="1241.5" cy="400.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #10 · QUIC: 85.3 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #1 · QUIC: 84.4 ms" cx="1390.0" cy="400.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #1 · QUIC: 84.4 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #2 · QUIC: 508.0 ms" cx="1390.0" cy="380.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #2 · QUIC: 508.0 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #3 · QUIC: 99.3 ms" cx="1390.0" cy="399.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #3 · QUIC: 99.3 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #4 · QUIC: 144.4 ms" cx="1390.0" cy="397.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #4 · QUIC: 144.4 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #5 · QUIC: 93.3 ms" cx="1390.0" cy="399.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #5 · QUIC: 93.3 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #6 · QUIC: 79.2 ms" cx="1390.0" cy="400.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #6 · QUIC: 79.2 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #7 · QUIC: 213.5 ms" cx="1390.0" cy="394.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #7 · QUIC: 213.5 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #8 · QUIC: 76.6 ms" cx="1390.0" cy="400.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #8 · QUIC: 76.6 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #9 · QUIC: 355.3 ms" cx="1390.0" cy="387.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #9 · QUIC: 355.3 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #10 · QUIC: 60.0 ms" cx="1390.0" cy="401.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #10 · QUIC: 60.0 ms</title></circle>
+  <polyline points="796.0,403.2 944.5,387.0 1093.0,366.3 1241.5,337.8 1390.0,303.8" fill="none" stroke="#c14343" stroke-width="2.4" stroke-linejoin="round" />
+  <polyline points="796.0,402.6 944.5,402.0 1093.0,401.4 1241.5,398.5 1390.0,396.1" fill="none" stroke="#2573b3" stroke-width="2.4" stroke-linejoin="round" />
+  <rect class="pt pt-mean" data-tip="C0 (0%) · TCP/TLS 1.3: 17.7 ms" x="791.8" y="399.0" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C0 (0%) · TCP/TLS 1.3: 17.7 ms</title></rect>
+  <rect class="pt pt-mean" data-tip="C6 (5%) · TCP/TLS 1.3: 367.0 ms" x="940.3" y="382.8" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C6 (5%) · TCP/TLS 1.3: 367.0 ms</title></rect>
+  <rect class="pt pt-mean" data-tip="C7 (10%) · TCP/TLS 1.3: 814.2 ms" x="1088.8" y="362.1" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C7 (10%) · TCP/TLS 1.3: 814.2 ms</title></rect>
+  <rect class="pt pt-mean" data-tip="C8 (15%) · TCP/TLS 1.3: 1428.6 ms" x="1237.3" y="333.6" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C8 (15%) · TCP/TLS 1.3: 1428.6 ms</title></rect>
+  <rect class="pt pt-mean" data-tip="C9 (20%) · TCP/TLS 1.3: 2161.9 ms" x="1385.8" y="299.6" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C9 (20%) · TCP/TLS 1.3: 2161.9 ms</title></rect>
+  <circle class="pt pt-mean" data-tip="C0 (0%) · QUIC: 29.4 ms" cx="796.0" cy="402.6" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C0 (0%) · QUIC: 29.4 ms</title></circle>
+  <circle class="pt pt-mean" data-tip="C6 (5%) · QUIC: 43.6 ms" cx="944.5" cy="402.0" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C6 (5%) · QUIC: 43.6 ms</title></circle>
+  <circle class="pt pt-mean" data-tip="C7 (10%) · QUIC: 55.2 ms" cx="1093.0" cy="401.4" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C7 (10%) · QUIC: 55.2 ms</title></circle>
+  <circle class="pt pt-mean" data-tip="C8 (15%) · QUIC: 119.2 ms" cx="1241.5" cy="398.5" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C8 (15%) · QUIC: 119.2 ms</title></circle>
+  <circle class="pt pt-mean" data-tip="C9 (20%) · QUIC: 171.4 ms" cx="1390.0" cy="396.1" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C9 (20%) · QUIC: 171.4 ms</title></circle>
+  <text x="796.0" y="421.0" text-anchor="middle" font-size="11" fill="#64748b">0</text>
+  <text x="944.5" y="421.0" text-anchor="middle" font-size="11" fill="#64748b">5</text>
+  <text x="1093.0" y="421.0" text-anchor="middle" font-size="11" fill="#64748b">10</text>
+  <text x="1241.5" y="421.0" text-anchor="middle" font-size="11" fill="#64748b">15</text>
+  <text x="1390.0" y="421.0" text-anchor="middle" font-size="11" fill="#64748b">20</text>
+  <text x="1093.0" y="439.0" text-anchor="middle" font-size="12" font-weight="500" fill="#111827">Packet loss (netem, %)</text>
+  <rect x="24" y="468" width="684" height="368" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="88.0" y="510.0" width="594.0" height="278.0" fill="#fafafa" />
+  <text x="88.0" y="499.0" font-size="14" font-weight="600" fill="#111827">Scenario C: Mean Application Goodput</text>
+  <line x1="88.0" y1="788.0" x2="682.0" y2="788.0" stroke="#e2e8f0" stroke-width="1" />
+  <text x="80.0" y="792.0" text-anchor="end" font-size="11" fill="#64748b">0</text>
+  <line x1="88.0" y1="718.5" x2="682.0" y2="718.5" stroke="#e2e8f0" stroke-width="1" />
+  <text x="80.0" y="722.5" text-anchor="end" font-size="11" fill="#64748b">25</text>
+  <line x1="88.0" y1="649.0" x2="682.0" y2="649.0" stroke="#e2e8f0" stroke-width="1" />
+  <text x="80.0" y="653.0" text-anchor="end" font-size="11" fill="#64748b">50</text>
+  <line x1="88.0" y1="579.5" x2="682.0" y2="579.5" stroke="#e2e8f0" stroke-width="1" />
+  <text x="80.0" y="583.5" text-anchor="end" font-size="11" fill="#64748b">75</text>
+  <line x1="88.0" y1="510.0" x2="682.0" y2="510.0" stroke="#e2e8f0" stroke-width="1" />
+  <text x="80.0" y="514.0" text-anchor="end" font-size="11" fill="#64748b">100</text>
+  <text x="45.0" y="649.0" text-anchor="middle" font-size="11" fill="#64748b" transform="rotate(-90 45.0 649.0)">kbps</text>
+  <rect class="pt" data-tip="C0 (0%) · iter #1 · TCP/TLS: 82.6 kbps" x="85.4" y="555.8" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #1 · TCP/TLS: 82.6 kbps</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #2 · TCP/TLS: 82.8 kbps" x="85.4" y="555.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #2 · TCP/TLS: 82.8 kbps</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #3 · TCP/TLS: 82.7 kbps" x="85.4" y="555.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #3 · TCP/TLS: 82.7 kbps</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #4 · TCP/TLS: 82.8 kbps" x="85.4" y="555.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #4 · TCP/TLS: 82.8 kbps</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #5 · TCP/TLS: 82.0 kbps" x="85.4" y="557.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #5 · TCP/TLS: 82.0 kbps</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #6 · TCP/TLS: 82.8 kbps" x="85.4" y="555.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #6 · TCP/TLS: 82.8 kbps</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #7 · TCP/TLS: 82.8 kbps" x="85.4" y="555.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #7 · TCP/TLS: 82.8 kbps</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #8 · TCP/TLS: 82.2 kbps" x="85.4" y="556.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #8 · TCP/TLS: 82.2 kbps</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #9 · TCP/TLS: 82.7 kbps" x="85.4" y="555.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #9 · TCP/TLS: 82.7 kbps</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #10 · TCP/TLS: 82.8 kbps" x="85.4" y="555.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #10 · TCP/TLS: 82.8 kbps</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #1 · TCP/TLS: 68.7 kbps" x="233.9" y="594.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #1 · TCP/TLS: 68.7 kbps</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #2 · TCP/TLS: 82.2 kbps" x="233.9" y="556.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #2 · TCP/TLS: 82.2 kbps</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #3 · TCP/TLS: 53.8 kbps" x="233.9" y="635.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #3 · TCP/TLS: 53.8 kbps</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #4 · TCP/TLS: 81.9 kbps" x="233.9" y="557.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #4 · TCP/TLS: 81.9 kbps</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #5 · TCP/TLS: 52.1 kbps" x="233.9" y="640.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #5 · TCP/TLS: 52.1 kbps</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #6 · TCP/TLS: 73.0 kbps" x="233.9" y="582.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #6 · TCP/TLS: 73.0 kbps</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #7 · TCP/TLS: 79.6 kbps" x="233.9" y="564.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #7 · TCP/TLS: 79.6 kbps</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #8 · TCP/TLS: 71.5 kbps" x="233.9" y="586.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #8 · TCP/TLS: 71.5 kbps</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #9 · TCP/TLS: 61.0 kbps" x="233.9" y="615.8" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #9 · TCP/TLS: 61.0 kbps</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #10 · TCP/TLS: 52.9 kbps" x="233.9" y="638.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #10 · TCP/TLS: 52.9 kbps</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #1 · TCP/TLS: 31.7 kbps" x="382.4" y="697.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #1 · TCP/TLS: 31.7 kbps</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #2 · TCP/TLS: 31.6 kbps" x="382.4" y="697.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #2 · TCP/TLS: 31.6 kbps</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #3 · TCP/TLS: 67.5 kbps" x="382.4" y="597.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #3 · TCP/TLS: 67.5 kbps</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #4 · TCP/TLS: 44.4 kbps" x="382.4" y="661.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #4 · TCP/TLS: 44.4 kbps</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #5 · TCP/TLS: 25.5 kbps" x="382.4" y="714.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #5 · TCP/TLS: 25.5 kbps</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #6 · TCP/TLS: 38.3 kbps" x="382.4" y="678.8" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #6 · TCP/TLS: 38.3 kbps</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #7 · TCP/TLS: 53.5 kbps" x="382.4" y="636.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #7 · TCP/TLS: 53.5 kbps</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #8 · TCP/TLS: 40.8 kbps" x="382.4" y="672.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #8 · TCP/TLS: 40.8 kbps</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #9 · TCP/TLS: 23.2 kbps" x="382.4" y="720.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #9 · TCP/TLS: 23.2 kbps</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #10 · TCP/TLS: 28.6 kbps" x="382.4" y="705.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #10 · TCP/TLS: 28.6 kbps</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #1 · TCP/TLS: 20.6 kbps" x="530.9" y="728.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #1 · TCP/TLS: 20.6 kbps</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #2 · TCP/TLS: 18.1 kbps" x="530.9" y="735.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #2 · TCP/TLS: 18.1 kbps</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #3 · TCP/TLS: 37.9 kbps" x="530.9" y="680.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #3 · TCP/TLS: 37.9 kbps</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #4 · TCP/TLS: 20.8 kbps" x="530.9" y="727.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #4 · TCP/TLS: 20.8 kbps</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #5 · TCP/TLS: 25.9 kbps" x="530.9" y="713.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #5 · TCP/TLS: 25.9 kbps</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #6 · TCP/TLS: 19.3 kbps" x="530.9" y="731.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #6 · TCP/TLS: 19.3 kbps</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #7 · TCP/TLS: 21.9 kbps" x="530.9" y="724.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #7 · TCP/TLS: 21.9 kbps</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #8 · TCP/TLS: 17.2 kbps" x="530.9" y="737.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #8 · TCP/TLS: 17.2 kbps</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #9 · TCP/TLS: 30.1 kbps" x="530.9" y="701.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #9 · TCP/TLS: 30.1 kbps</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #10 · TCP/TLS: 13.7 kbps" x="530.9" y="747.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #10 · TCP/TLS: 13.7 kbps</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #1 · TCP/TLS: 6.5 kbps" x="679.4" y="767.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #1 · TCP/TLS: 6.5 kbps</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #2 · TCP/TLS: 16.9 kbps" x="679.4" y="738.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #2 · TCP/TLS: 16.9 kbps</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #3 · TCP/TLS: 14.9 kbps" x="679.4" y="743.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #3 · TCP/TLS: 14.9 kbps</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #4 · TCP/TLS: 7.6 kbps" x="679.4" y="764.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #4 · TCP/TLS: 7.6 kbps</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #5 · TCP/TLS: 23.3 kbps" x="679.4" y="720.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #5 · TCP/TLS: 23.3 kbps</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #6 · TCP/TLS: 45.1 kbps" x="679.4" y="659.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #6 · TCP/TLS: 45.1 kbps</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #7 · TCP/TLS: 0.0 kbps" x="679.4" y="785.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #7 · TCP/TLS: 0.0 kbps</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #8 · TCP/TLS: 14.7 kbps" x="679.4" y="744.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #8 · TCP/TLS: 14.7 kbps</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #9 · TCP/TLS: 11.5 kbps" x="679.4" y="753.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #9 · TCP/TLS: 11.5 kbps</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #10 · TCP/TLS: 14.8 kbps" x="679.4" y="744.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #10 · TCP/TLS: 14.8 kbps</title></rect>
+  <circle class="pt" data-tip="C0 (0%) · iter #1 · QUIC: 82.5 kbps" cx="88.0" cy="558.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #1 · QUIC: 82.5 kbps</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #2 · QUIC: 82.7 kbps" cx="88.0" cy="558.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #2 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #3 · QUIC: 82.7 kbps" cx="88.0" cy="558.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #3 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #4 · QUIC: 82.8 kbps" cx="88.0" cy="557.9" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #4 · QUIC: 82.8 kbps</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #5 · QUIC: 82.6 kbps" cx="88.0" cy="558.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #5 · QUIC: 82.6 kbps</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #6 · QUIC: 82.9 kbps" cx="88.0" cy="557.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #6 · QUIC: 82.9 kbps</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #7 · QUIC: 82.8 kbps" cx="88.0" cy="557.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #7 · QUIC: 82.8 kbps</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #8 · QUIC: 82.7 kbps" cx="88.0" cy="558.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #8 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #9 · QUIC: 82.6 kbps" cx="88.0" cy="558.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #9 · QUIC: 82.6 kbps</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #10 · QUIC: 82.7 kbps" cx="88.0" cy="558.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #10 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #1 · QUIC: 82.6 kbps" cx="236.5" cy="558.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #1 · QUIC: 82.6 kbps</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #2 · QUIC: 82.7 kbps" cx="236.5" cy="558.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #2 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #3 · QUIC: 82.7 kbps" cx="236.5" cy="558.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #3 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #4 · QUIC: 82.6 kbps" cx="236.5" cy="558.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #4 · QUIC: 82.6 kbps</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #5 · QUIC: 82.6 kbps" cx="236.5" cy="558.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #5 · QUIC: 82.6 kbps</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #6 · QUIC: 82.6 kbps" cx="236.5" cy="558.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #6 · QUIC: 82.6 kbps</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #7 · QUIC: 82.5 kbps" cx="236.5" cy="558.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #7 · QUIC: 82.5 kbps</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #8 · QUIC: 82.1 kbps" cx="236.5" cy="559.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #8 · QUIC: 82.1 kbps</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #9 · QUIC: 82.7 kbps" cx="236.5" cy="558.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #9 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #10 · QUIC: 81.4 kbps" cx="236.5" cy="561.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #10 · QUIC: 81.4 kbps</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #1 · QUIC: 82.8 kbps" cx="385.0" cy="557.9" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #1 · QUIC: 82.8 kbps</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #2 · QUIC: 82.3 kbps" cx="385.0" cy="559.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #2 · QUIC: 82.3 kbps</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #3 · QUIC: 82.2 kbps" cx="385.0" cy="559.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #3 · QUIC: 82.2 kbps</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #4 · QUIC: 82.2 kbps" cx="385.0" cy="559.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #4 · QUIC: 82.2 kbps</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #5 · QUIC: 82.3 kbps" cx="385.0" cy="559.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #5 · QUIC: 82.3 kbps</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #6 · QUIC: 82.8 kbps" cx="385.0" cy="557.9" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #6 · QUIC: 82.8 kbps</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #7 · QUIC: 82.6 kbps" cx="385.0" cy="558.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #7 · QUIC: 82.6 kbps</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #8 · QUIC: 82.7 kbps" cx="385.0" cy="558.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #8 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #9 · QUIC: 82.3 kbps" cx="385.0" cy="559.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #9 · QUIC: 82.3 kbps</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #10 · QUIC: 82.6 kbps" cx="385.0" cy="558.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #10 · QUIC: 82.6 kbps</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #1 · QUIC: 80.2 kbps" cx="533.5" cy="565.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #1 · QUIC: 80.2 kbps</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #2 · QUIC: 81.2 kbps" cx="533.5" cy="562.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #2 · QUIC: 81.2 kbps</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #3 · QUIC: 81.5 kbps" cx="533.5" cy="561.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #3 · QUIC: 81.5 kbps</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #4 · QUIC: 82.6 kbps" cx="533.5" cy="558.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #4 · QUIC: 82.6 kbps</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #5 · QUIC: 82.6 kbps" cx="533.5" cy="558.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #5 · QUIC: 82.6 kbps</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #6 · QUIC: 82.7 kbps" cx="533.5" cy="558.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #6 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #7 · QUIC: 82.5 kbps" cx="533.5" cy="558.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #7 · QUIC: 82.5 kbps</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #8 · QUIC: 82.7 kbps" cx="533.5" cy="558.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #8 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #9 · QUIC: 82.6 kbps" cx="533.5" cy="558.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #9 · QUIC: 82.6 kbps</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #10 · QUIC: 82.6 kbps" cx="533.5" cy="558.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #10 · QUIC: 82.6 kbps</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #1 · QUIC: 81.6 kbps" cx="682.0" cy="561.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #1 · QUIC: 81.6 kbps</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #2 · QUIC: 81.5 kbps" cx="682.0" cy="561.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #2 · QUIC: 81.5 kbps</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #3 · QUIC: 82.5 kbps" cx="682.0" cy="558.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #3 · QUIC: 82.5 kbps</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #4 · QUIC: 80.7 kbps" cx="682.0" cy="563.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #4 · QUIC: 80.7 kbps</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #5 · QUIC: 82.7 kbps" cx="682.0" cy="558.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #5 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #6 · QUIC: 82.7 kbps" cx="682.0" cy="558.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #6 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #7 · QUIC: 82.7 kbps" cx="682.0" cy="558.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #7 · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #8 · QUIC: 82.5 kbps" cx="682.0" cy="558.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #8 · QUIC: 82.5 kbps</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #9 · QUIC: 82.3 kbps" cx="682.0" cy="559.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #9 · QUIC: 82.3 kbps</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #10 · QUIC: 82.4 kbps" cx="682.0" cy="559.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #10 · QUIC: 82.4 kbps</title></circle>
+  <polyline points="88.0,558.3 236.5,599.8 385.0,680.9 533.5,725.4 682.0,744.8" fill="none" stroke="#c14343" stroke-width="2.4" stroke-linejoin="round" />
+  <polyline points="88.0,558.1 236.5,558.8 385.0,558.7 533.5,559.7 682.0,559.6" fill="none" stroke="#2573b3" stroke-width="2.4" stroke-linejoin="round" />
+  <rect class="pt pt-mean" data-tip="C0 (0%) · TCP/TLS 1.3: 82.6 kbps" x="83.8" y="554.1" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C0 (0%) · TCP/TLS 1.3: 82.6 kbps</title></rect>
+  <rect class="pt pt-mean" data-tip="C6 (5%) · TCP/TLS 1.3: 67.7 kbps" x="232.3" y="595.6" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C6 (5%) · TCP/TLS 1.3: 67.7 kbps</title></rect>
+  <rect class="pt pt-mean" data-tip="C7 (10%) · TCP/TLS 1.3: 38.5 kbps" x="380.8" y="676.7" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C7 (10%) · TCP/TLS 1.3: 38.5 kbps</title></rect>
+  <rect class="pt pt-mean" data-tip="C8 (15%) · TCP/TLS 1.3: 22.5 kbps" x="529.3" y="721.2" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C8 (15%) · TCP/TLS 1.3: 22.5 kbps</title></rect>
+  <rect class="pt pt-mean" data-tip="C9 (20%) · TCP/TLS 1.3: 15.5 kbps" x="677.8" y="740.6" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C9 (20%) · TCP/TLS 1.3: 15.5 kbps</title></rect>
+  <circle class="pt pt-mean" data-tip="C0 (0%) · QUIC: 82.7 kbps" cx="88.0" cy="558.1" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C0 (0%) · QUIC: 82.7 kbps</title></circle>
+  <circle class="pt pt-mean" data-tip="C6 (5%) · QUIC: 82.4 kbps" cx="236.5" cy="558.8" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C6 (5%) · QUIC: 82.4 kbps</title></circle>
+  <circle class="pt pt-mean" data-tip="C7 (10%) · QUIC: 82.5 kbps" cx="385.0" cy="558.7" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C7 (10%) · QUIC: 82.5 kbps</title></circle>
+  <circle class="pt pt-mean" data-tip="C8 (15%) · QUIC: 82.1 kbps" cx="533.5" cy="559.7" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C8 (15%) · QUIC: 82.1 kbps</title></circle>
+  <circle class="pt pt-mean" data-tip="C9 (20%) · QUIC: 82.2 kbps" cx="682.0" cy="559.6" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C9 (20%) · QUIC: 82.2 kbps</title></circle>
+  <text x="88.0" y="805.0" text-anchor="middle" font-size="11" fill="#64748b">0</text>
+  <text x="236.5" y="805.0" text-anchor="middle" font-size="11" fill="#64748b">5</text>
+  <text x="385.0" y="805.0" text-anchor="middle" font-size="11" fill="#64748b">10</text>
+  <text x="533.5" y="805.0" text-anchor="middle" font-size="11" fill="#64748b">15</text>
+  <text x="682.0" y="805.0" text-anchor="middle" font-size="11" fill="#64748b">20</text>
+  <text x="385.0" y="823.0" text-anchor="middle" font-size="12" font-weight="500" fill="#111827">Packet loss (netem, %)</text>
+  <rect x="732" y="468" width="684" height="368" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="796.0" y="510.0" width="594.0" height="278.0" fill="#fafafa" />
+  <text x="796.0" y="499.0" font-size="14" font-weight="600" fill="#111827">Scenario C: Transport Handshake Time</text>
+  <line x1="796.0" y1="788.0" x2="1390.0" y2="788.0" stroke="#e2e8f0" stroke-width="1" />
+  <text x="788.0" y="792.0" text-anchor="end" font-size="11" fill="#64748b">0</text>
+  <line x1="796.0" y1="695.3" x2="1390.0" y2="695.3" stroke="#e2e8f0" stroke-width="1" />
+  <text x="788.0" y="699.3" text-anchor="end" font-size="11" fill="#64748b">5000</text>
+  <line x1="796.0" y1="602.7" x2="1390.0" y2="602.7" stroke="#e2e8f0" stroke-width="1" />
+  <text x="788.0" y="606.7" text-anchor="end" font-size="11" fill="#64748b">10000</text>
+  <line x1="796.0" y1="510.0" x2="1390.0" y2="510.0" stroke="#e2e8f0" stroke-width="1" />
+  <text x="788.0" y="514.0" text-anchor="end" font-size="11" fill="#64748b">15000</text>
+  <text x="753.0" y="649.0" text-anchor="middle" font-size="11" fill="#64748b" transform="rotate(-90 753.0 649.0)">ms</text>
+  <rect class="pt" data-tip="C0 (0%) · iter #1 · TCP/TLS: 715.6 ms" x="793.4" y="772.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #1 · TCP/TLS: 715.6 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #2 · TCP/TLS: 675.7 ms" x="793.4" y="772.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #2 · TCP/TLS: 675.7 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #3 · TCP/TLS: 665.5 ms" x="793.4" y="773.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #3 · TCP/TLS: 665.5 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #4 · TCP/TLS: 666.3 ms" x="793.4" y="773.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #4 · TCP/TLS: 666.3 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #5 · TCP/TLS: 719.1 ms" x="793.4" y="772.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #5 · TCP/TLS: 719.1 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #6 · TCP/TLS: 687.0 ms" x="793.4" y="772.7" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #6 · TCP/TLS: 687.0 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #7 · TCP/TLS: 664.1 ms" x="793.4" y="773.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #7 · TCP/TLS: 664.1 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #8 · TCP/TLS: 666.9 ms" x="793.4" y="773.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #8 · TCP/TLS: 666.9 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #9 · TCP/TLS: 689.2 ms" x="793.4" y="772.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #9 · TCP/TLS: 689.2 ms</title></rect>
+  <rect class="pt" data-tip="C0 (0%) · iter #10 · TCP/TLS: 779.6 ms" x="793.4" y="771.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C0 (0%) · iter #10 · TCP/TLS: 779.6 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #1 · TCP/TLS: 704.8 ms" x="941.9" y="772.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #1 · TCP/TLS: 704.8 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #2 · TCP/TLS: 675.3 ms" x="941.9" y="772.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #2 · TCP/TLS: 675.3 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #3 · TCP/TLS: 664.1 ms" x="941.9" y="773.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #3 · TCP/TLS: 664.1 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #4 · TCP/TLS: 669.6 ms" x="941.9" y="773.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #4 · TCP/TLS: 669.6 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #5 · TCP/TLS: 707.8 ms" x="941.9" y="772.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #5 · TCP/TLS: 707.8 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #6 · TCP/TLS: 659.3 ms" x="941.9" y="773.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #6 · TCP/TLS: 659.3 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #7 · TCP/TLS: 696.0 ms" x="941.9" y="772.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #7 · TCP/TLS: 696.0 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #8 · TCP/TLS: 1935.8 ms" x="941.9" y="749.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #8 · TCP/TLS: 1935.8 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #9 · TCP/TLS: 720.5 ms" x="941.9" y="772.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #9 · TCP/TLS: 720.5 ms</title></rect>
+  <rect class="pt" data-tip="C6 (5%) · iter #10 · TCP/TLS: 690.1 ms" x="941.9" y="772.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C6 (5%) · iter #10 · TCP/TLS: 690.1 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #1 · TCP/TLS: 643.9 ms" x="1090.4" y="773.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #1 · TCP/TLS: 643.9 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #2 · TCP/TLS: 660.0 ms" x="1090.4" y="773.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #2 · TCP/TLS: 660.0 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #3 · TCP/TLS: 746.0 ms" x="1090.4" y="771.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #3 · TCP/TLS: 746.0 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #4 · TCP/TLS: 727.4 ms" x="1090.4" y="771.9" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #4 · TCP/TLS: 727.4 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #5 · TCP/TLS: 700.2 ms" x="1090.4" y="772.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #5 · TCP/TLS: 700.2 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #6 · TCP/TLS: 652.5 ms" x="1090.4" y="773.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #6 · TCP/TLS: 652.5 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #7 · TCP/TLS: 732.1 ms" x="1090.4" y="771.8" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #7 · TCP/TLS: 732.1 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #8 · TCP/TLS: 656.7 ms" x="1090.4" y="773.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #8 · TCP/TLS: 656.7 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #9 · TCP/TLS: 668.2 ms" x="1090.4" y="773.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #9 · TCP/TLS: 668.2 ms</title></rect>
+  <rect class="pt" data-tip="C7 (10%) · iter #10 · TCP/TLS: 636.8 ms" x="1090.4" y="773.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C7 (10%) · iter #10 · TCP/TLS: 636.8 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #1 · TCP/TLS: 664.7 ms" x="1238.9" y="773.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #1 · TCP/TLS: 664.7 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #2 · TCP/TLS: 2118.4 ms" x="1238.9" y="746.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #2 · TCP/TLS: 2118.4 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #3 · TCP/TLS: 1747.2 ms" x="1238.9" y="753.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #3 · TCP/TLS: 1747.2 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #4 · TCP/TLS: 703.0 ms" x="1238.9" y="772.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #4 · TCP/TLS: 703.0 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #5 · TCP/TLS: 1734.9 ms" x="1238.9" y="753.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #5 · TCP/TLS: 1734.9 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #6 · TCP/TLS: 910.8 ms" x="1238.9" y="768.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #6 · TCP/TLS: 910.8 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #7 · TCP/TLS: 5079.9 ms" x="1238.9" y="691.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #7 · TCP/TLS: 5079.9 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #8 · TCP/TLS: 2158.9 ms" x="1238.9" y="745.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #8 · TCP/TLS: 2158.9 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #9 · TCP/TLS: 1964.1 ms" x="1238.9" y="749.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #9 · TCP/TLS: 1964.1 ms</title></rect>
+  <rect class="pt" data-tip="C8 (15%) · iter #10 · TCP/TLS: 662.6 ms" x="1238.9" y="773.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C8 (15%) · iter #10 · TCP/TLS: 662.6 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #1 · TCP/TLS: 2127.5 ms" x="1387.4" y="746.0" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #1 · TCP/TLS: 2127.5 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #2 · TCP/TLS: 746.8 ms" x="1387.4" y="771.6" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #2 · TCP/TLS: 746.8 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #3 · TCP/TLS: 1887.6 ms" x="1387.4" y="750.4" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #3 · TCP/TLS: 1887.6 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #4 · TCP/TLS: 761.7 ms" x="1387.4" y="771.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #4 · TCP/TLS: 761.7 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #5 · TCP/TLS: 931.8 ms" x="1387.4" y="768.1" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #5 · TCP/TLS: 931.8 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #6 · TCP/TLS: 654.0 ms" x="1387.4" y="773.3" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #6 · TCP/TLS: 654.0 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #8 · TCP/TLS: 2964.4 ms" x="1387.4" y="730.5" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #8 · TCP/TLS: 2964.4 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #9 · TCP/TLS: 2060.5 ms" x="1387.4" y="747.2" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #9 · TCP/TLS: 2060.5 ms</title></rect>
+  <rect class="pt" data-tip="C9 (20%) · iter #10 · TCP/TLS: 3105.4 ms" x="1387.4" y="727.8" width="5.2" height="5.2" fill="#c14343" fill-opacity="0.20"><title>C9 (20%) · iter #10 · TCP/TLS: 3105.4 ms</title></rect>
+  <circle class="pt" data-tip="C0 (0%) · iter #1 · QUIC: 1000.4 ms" cx="796.0" cy="769.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #1 · QUIC: 1000.4 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #2 · QUIC: 995.2 ms" cx="796.0" cy="769.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #2 · QUIC: 995.2 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #3 · QUIC: 990.0 ms" cx="796.0" cy="769.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #3 · QUIC: 990.0 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #4 · QUIC: 982.5 ms" cx="796.0" cy="769.8" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #4 · QUIC: 982.5 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #5 · QUIC: 992.0 ms" cx="796.0" cy="769.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #5 · QUIC: 992.0 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #6 · QUIC: 1005.1 ms" cx="796.0" cy="769.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #6 · QUIC: 1005.1 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #7 · QUIC: 1003.0 ms" cx="796.0" cy="769.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #7 · QUIC: 1003.0 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #8 · QUIC: 1002.7 ms" cx="796.0" cy="769.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #8 · QUIC: 1002.7 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #9 · QUIC: 1000.9 ms" cx="796.0" cy="769.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #9 · QUIC: 1000.9 ms</title></circle>
+  <circle class="pt" data-tip="C0 (0%) · iter #10 · QUIC: 1027.4 ms" cx="796.0" cy="769.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C0 (0%) · iter #10 · QUIC: 1027.4 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #1 · QUIC: 998.1 ms" cx="944.5" cy="769.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #1 · QUIC: 998.1 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #2 · QUIC: 1004.3 ms" cx="944.5" cy="769.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #2 · QUIC: 1004.3 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #3 · QUIC: 994.3 ms" cx="944.5" cy="769.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #3 · QUIC: 994.3 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #4 · QUIC: 1018.2 ms" cx="944.5" cy="769.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #4 · QUIC: 1018.2 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #5 · QUIC: 992.4 ms" cx="944.5" cy="769.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #5 · QUIC: 992.4 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #6 · QUIC: 982.5 ms" cx="944.5" cy="769.8" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #6 · QUIC: 982.5 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #7 · QUIC: 1019.1 ms" cx="944.5" cy="769.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #7 · QUIC: 1019.1 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #8 · QUIC: 998.6 ms" cx="944.5" cy="769.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #8 · QUIC: 998.6 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #9 · QUIC: 2566.1 ms" cx="944.5" cy="740.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #9 · QUIC: 2566.1 ms</title></circle>
+  <circle class="pt" data-tip="C6 (5%) · iter #10 · QUIC: 996.9 ms" cx="944.5" cy="769.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C6 (5%) · iter #10 · QUIC: 996.9 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #1 · QUIC: 1007.2 ms" cx="1093.0" cy="769.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #1 · QUIC: 1007.2 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #2 · QUIC: 3801.3 ms" cx="1093.0" cy="717.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #2 · QUIC: 3801.3 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #3 · QUIC: 3732.1 ms" cx="1093.0" cy="718.8" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #3 · QUIC: 3732.1 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #4 · QUIC: 1044.1 ms" cx="1093.0" cy="768.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #4 · QUIC: 1044.1 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #5 · QUIC: 987.2 ms" cx="1093.0" cy="769.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #5 · QUIC: 987.2 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #6 · QUIC: 1002.6 ms" cx="1093.0" cy="769.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #6 · QUIC: 1002.6 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #7 · QUIC: 3610.8 ms" cx="1093.0" cy="721.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #7 · QUIC: 3610.8 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #8 · QUIC: 991.7 ms" cx="1093.0" cy="769.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #8 · QUIC: 991.7 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #9 · QUIC: 1051.3 ms" cx="1093.0" cy="768.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #9 · QUIC: 1051.3 ms</title></circle>
+  <circle class="pt" data-tip="C7 (10%) · iter #10 · QUIC: 1049.7 ms" cx="1093.0" cy="768.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C7 (10%) · iter #10 · QUIC: 1049.7 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #1 · QUIC: 2077.1 ms" cx="1241.5" cy="749.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #1 · QUIC: 2077.1 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #2 · QUIC: 990.7 ms" cx="1241.5" cy="769.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #2 · QUIC: 990.7 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #3 · QUIC: 993.6 ms" cx="1241.5" cy="769.6" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #3 · QUIC: 993.6 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #4 · QUIC: 1007.2 ms" cx="1241.5" cy="769.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #4 · QUIC: 1007.2 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #5 · QUIC: 1004.4 ms" cx="1241.5" cy="769.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #5 · QUIC: 1004.4 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #6 · QUIC: 1005.4 ms" cx="1241.5" cy="769.4" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #6 · QUIC: 1005.4 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #7 · QUIC: 1779.4 ms" cx="1241.5" cy="755.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #7 · QUIC: 1779.4 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #8 · QUIC: 1031.5 ms" cx="1241.5" cy="768.9" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #8 · QUIC: 1031.5 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #9 · QUIC: 1021.0 ms" cx="1241.5" cy="769.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #9 · QUIC: 1021.0 ms</title></circle>
+  <circle class="pt" data-tip="C8 (15%) · iter #10 · QUIC: 996.2 ms" cx="1241.5" cy="769.5" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C8 (15%) · iter #10 · QUIC: 996.2 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #1 · QUIC: 1718.6 ms" cx="1390.0" cy="756.1" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #1 · QUIC: 1718.6 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #2 · QUIC: 1009.7 ms" cx="1390.0" cy="769.3" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #2 · QUIC: 1009.7 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #3 · QUIC: 1013.4 ms" cx="1390.0" cy="769.2" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #3 · QUIC: 1013.4 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #4 · QUIC: 1725.7 ms" cx="1390.0" cy="756.0" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #4 · QUIC: 1725.7 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #5 · QUIC: 3576.5 ms" cx="1390.0" cy="721.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #5 · QUIC: 3576.5 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #6 · QUIC: 2118.8 ms" cx="1390.0" cy="748.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #6 · QUIC: 2118.8 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #7 · QUIC: 1041.4 ms" cx="1390.0" cy="768.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #7 · QUIC: 1041.4 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #8 · QUIC: 2107.8 ms" cx="1390.0" cy="748.9" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #8 · QUIC: 2107.8 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #9 · QUIC: 12089.8 ms" cx="1390.0" cy="563.9" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #9 · QUIC: 12089.8 ms</title></circle>
+  <circle class="pt" data-tip="C9 (20%) · iter #10 · QUIC: 989.0 ms" cx="1390.0" cy="769.7" r="2.8" fill="#2573b3" fill-opacity="0.20"><title>C9 (20%) · iter #10 · QUIC: 989.0 ms</title></circle>
+  <polyline points="796.0,775.2 944.5,772.9 1093.0,775.4 1241.5,755.1 1390.0,756.6" fill="none" stroke="#c14343" stroke-width="2.4" stroke-linejoin="round" />
+  <polyline points="796.0,769.5 944.5,766.6 1093.0,754.1 1241.5,765.9 1390.0,737.2" fill="none" stroke="#2573b3" stroke-width="2.4" stroke-linejoin="round" />
+  <rect class="pt pt-mean" data-tip="C0 (0%) · TCP/TLS 1.3: 692.9 ms" x="791.8" y="771.0" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C0 (0%) · TCP/TLS 1.3: 692.9 ms</title></rect>
+  <rect class="pt pt-mean" data-tip="C6 (5%) · TCP/TLS 1.3: 812.3 ms" x="940.3" y="768.7" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C6 (5%) · TCP/TLS 1.3: 812.3 ms</title></rect>
+  <rect class="pt pt-mean" data-tip="C7 (10%) · TCP/TLS 1.3: 682.4 ms" x="1088.8" y="771.2" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C7 (10%) · TCP/TLS 1.3: 682.4 ms</title></rect>
+  <rect class="pt pt-mean" data-tip="C8 (15%) · TCP/TLS 1.3: 1774.4 ms" x="1237.3" y="750.9" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C8 (15%) · TCP/TLS 1.3: 1774.4 ms</title></rect>
+  <rect class="pt pt-mean" data-tip="C9 (20%) · TCP/TLS 1.3: 1693.3 ms" x="1385.8" y="752.4" width="8.4" height="8.4" fill="#c14343" stroke="#ffffff" stroke-width="1.4"><title>C9 (20%) · TCP/TLS 1.3: 1693.3 ms</title></rect>
+  <circle class="pt pt-mean" data-tip="C0 (0%) · QUIC: 999.9 ms" cx="796.0" cy="769.5" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C0 (0%) · QUIC: 999.9 ms</title></circle>
+  <circle class="pt pt-mean" data-tip="C6 (5%) · QUIC: 1157.1 ms" cx="944.5" cy="766.6" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C6 (5%) · QUIC: 1157.1 ms</title></circle>
+  <circle class="pt pt-mean" data-tip="C7 (10%) · QUIC: 1827.8 ms" cx="1093.0" cy="754.1" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C7 (10%) · QUIC: 1827.8 ms</title></circle>
+  <circle class="pt pt-mean" data-tip="C8 (15%) · QUIC: 1190.6 ms" cx="1241.5" cy="765.9" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C8 (15%) · QUIC: 1190.6 ms</title></circle>
+  <circle class="pt pt-mean" data-tip="C9 (20%) · QUIC: 2739.1 ms" cx="1390.0" cy="737.2" r="4.6" fill="#2573b3" stroke="#ffffff" stroke-width="1.4"><title>C9 (20%) · QUIC: 2739.1 ms</title></circle>
+  <text x="796.0" y="805.0" text-anchor="middle" font-size="11" fill="#64748b">0</text>
+  <text x="944.5" y="805.0" text-anchor="middle" font-size="11" fill="#64748b">5</text>
+  <text x="1093.0" y="805.0" text-anchor="middle" font-size="11" fill="#64748b">10</text>
+  <text x="1241.5" y="805.0" text-anchor="middle" font-size="11" fill="#64748b">15</text>
+  <text x="1390.0" y="805.0" text-anchor="middle" font-size="11" fill="#64748b">20</text>
+  <text x="1093.0" y="823.0" text-anchor="middle" font-size="12" font-weight="500" fill="#111827">Packet loss (netem, %)</text>
+</svg>
